@@ -10,7 +10,7 @@ Breezy offers habit support for people who want to quit smoking. It is not medic
 
 ## Subscriptions
 
-Breezy Pro is an auto-renewing subscription, weekly, monthly or yearly. The price and period are shown on the purchase screen before you buy, in your local currency.
+Breezy Pro is an auto-renewing subscription, weekly, monthly or yearly. The price and period are shown on the purchase screen before you buy, in your local currency. Family plans, monthly or yearly, cover you and up to 5 people in your Apple Family Sharing group.
 
 - Payment is charged to your Apple Account (or Google Play account) at confirmation of purchase.
 - The subscription renews automatically unless you cancel at least 24 hours before the end of the current period.
